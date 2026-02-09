@@ -1,6 +1,6 @@
 # Report
 
-You can fin our report in the [Rapport_Projet_IA.pdf](https://gitlab2.istic.univ-rennes1.fr/ai-esir3-2025/projet_ai_merien_josso/-/blob/main/Rapport_Projet_IA.pdf?ref_type=heads) file
+You can find our report in the [Rapport_Projet_IA.pdf](https://gitlab2.istic.univ-rennes1.fr/ai-esir3-2025/projet_ai_merien_josso/-/blob/main/Rapport_Projet_IA.pdf?ref_type=heads) file
 
 ---
 dataset_info:
